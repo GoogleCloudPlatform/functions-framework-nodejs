@@ -1,7 +1,7 @@
 {
   "metadata": {
     "toolPackage": "@microsoft/api-extractor",
-    "toolVersion": "7.55.0",
+    "toolVersion": "7.60.2",
     "schemaVersion": 1011,
     "oldestForwardsCompatibleVersion": 1001,
     "tsdocConfig": {
@@ -474,7 +474,7 @@
         {
           "kind": "Interface",
           "canonicalReference": "@google-cloud/functions-framework!CloudFunctionsContext:interface",
-          "docComment": "/**\n * The Cloud Functions context object for the event. {@link https://cloud.google.com/functions/docs/writing/background#function_parameters}\n *\n * @public\n */\n",
+          "docComment": "/**\n * The Cloud Functions context object for the event.\n * {@link https://cloud.google.com/functions/docs/writing/background#function_parameters}\n *\n * @public\n */\n",
           "excerptTokens": [
             {
               "kind": "Content",
@@ -570,7 +570,7 @@
             {
               "kind": "PropertySignature",
               "canonicalReference": "@google-cloud/functions-framework!CloudFunctionsContext#timestamp:member",
-              "docComment": "/**\n * The date/time this event was created. For example: \"2018-04-09T07:56:12.975Z\" This will be formatted as ISO 8601.\n */\n",
+              "docComment": "/**\n * The date/time this event was created. For example: \"2018-04-09T07:56:12.975Z\"\n * This will be formatted as ISO 8601.\n */\n",
               "excerptTokens": [
                 {
                   "kind": "Content",
@@ -1179,7 +1179,7 @@
         {
           "kind": "Interface",
           "canonicalReference": "@google-cloud/functions-framework!InvocationResponse:interface",
-          "docComment": "/**\n * InvocationResponse interface describes the properties that can be set on an invocation response.\n *\n * @public\n */\n",
+          "docComment": "/**\n * InvocationResponse interface describes the properties that can be set on\n * an invocation response.\n *\n * @public\n */\n",
           "excerptTokens": [
             {
               "kind": "Content",
