@@ -58,7 +58,7 @@
   "author": "Google Inc.",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@microsoft/api-extractor": "7.55.0",
+    "@microsoft/api-extractor": "7.60.2",
     "@types/body-parser": "1.19.6",
     "@types/minimist": "1.2.5",
     "@types/mocha": "^10.0.0",
@@ -68,11 +68,14 @@
     "@types/supertest": "7.2.0",
     "google-artifactregistry-auth": "^3.5.0",
     "gts": "6.0.2",
-    "mocha": "^11.1 .0",
+    "mocha": "^11.7.6",
     "nise": "6.1.1",
     "pack-n-play": "4.2.2",
     "sinon": "22.1.0",
     "supertest": "^7.1.0",
     "typescript": "5.8.2"
+  },
+  "overrides": {
+    "serialize-javascript": "^7.1.5"
   }
 }
