@@ -4,6 +4,23 @@
 
 [1]: https://www.npmjs.com/package/@google-cloud/functions-framework?activeTab=versions
 
+## [5.0.6](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/compare/v5.0.5...v5.0.6) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#817](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/817)) ([7aa7dd7](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/7aa7dd7e0d1c768ee23d5994f122d9ebb589d028))
+* **deps-dev:** bump ip-address from 10.2.0 to 10.7.2 ([#806](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/806)) ([c56db2d](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/c56db2da29b875b1b65d9fb78a57f6a2a52c267d))
+* **deps-dev:** bump js-yaml from 4.2.0 to 4.3.2 ([#803](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/803)) ([86788ac](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/86788ac294767d79bbdd0533e0a56cc9b274cc21))
+* **deps-dev:** bump postcss-selector-parser from 7.1.1 to 7.1.5 ([#797](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/797)) ([6158e57](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/6158e57767e61f657caface11bd5037904d15cd3))
+* **deps-dev:** bump postcss-selector-parser from 7.1.5 to 7.2.1 ([#819](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/819)) ([9acc512](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/9acc512e129f63deedfda24224c7b40678becba3))
+* **deps-dev:** bump tar from 7.5.16 to 7.5.22 ([#785](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/785)) ([6f436b3](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/6f436b3ea1bd330cbb8007ff844f56358ff32b25))
+* **deps:** bump fast-uri from 3.1.2 to 3.1.7 ([#798](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/798)) ([7d8a483](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/7d8a483ac39804d2141d460069db1d195e38ca46))
+* **deps:** bump fast-uri from 3.1.7 to 3.1.9 ([#818](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/818)) ([a2172ce](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/a2172cee8545291e277615a848c3d0efddedbb5a))
+* **deps:** bump proxy-addr from 2.0.7 to 2.0.8 ([#820](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/820)) ([b43065e](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/b43065e8bffdeddc2e87822049a27ffcf2d8ca1c))
+* **deps:** update dependency body-parser to v2.4.0 [security] ([#783](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/783)) ([5868481](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/586848147f788dd99aec7edf18ad8b79f082d660))
+* **deps:** update vulnerable dependencies ([#814](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/814)) ([e0868c0](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/e0868c063059107dab2ffe5fbde142e595d774ce))
+
 ## [5.0.5](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/compare/v5.0.4...v5.0.5) (2026-06-29)
 
 
