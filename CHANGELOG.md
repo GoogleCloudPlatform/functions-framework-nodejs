@@ -4,6 +4,13 @@
 
 [1]: https://www.npmjs.com/package/@google-cloud/functions-framework?activeTab=versions
 
+## [5.1.0](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/compare/v5.0.6...v5.1.0) (2026-12-10)
+
+
+### Features
+
+* support Eventarc CE_PUBSUB_BINDING deliveries for CloudEvent functions ([#805](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/805)) ([07c0d82](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/commit/07c0d8217b3190da9717686c36bde604350b21c3))
+
 ## [5.0.6](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/compare/v5.0.5...v5.0.6) (2026-12-09)
 
 
