@@ -57,3 +57,7 @@ npm start
 ```
 
 Go to `localhost:8080/` and see your function execute!
+
+## Using ES modules with TypeScript
+
+For a `NodeNext` TypeScript example, see [Using ES modules with TypeScript](../typescript.md#using-es-modules-with-typescript).
