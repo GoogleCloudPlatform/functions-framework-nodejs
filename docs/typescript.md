@@ -93,6 +93,57 @@ the Functions Framework.
    });
    ```
 
+## Using ES modules with TypeScript
+
+To use TypeScript with native ES modules (ESM), keep the installation and
+build scripts above, add `"type": "module"` to `package.json`, and replace
+the TypeScript configuration with:
+
+```json
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src/**/*.ts"]
+}
+```
+
+Keep `"main": "dist/index.js"` in `package.json` and change the `start`
+script's target to `hello`. `NodeNext` uses Node.js's module resolution rules:
+relative imports in TypeScript source use the `.js` extension for the files
+that will be emitted by the compiler.
+
+Create `src/message.ts`:
+
+```typescript
+export const message = 'Hello from TypeScript ESM';
+```
+
+Create `src/index.ts`:
+
+```typescript
+import {http} from '@google-cloud/functions-framework';
+import {message} from './message.js';
+
+http('hello', (_req, res) => {
+  res.status(200).json({message});
+});
+```
+
+Run `npm run build`, then `npm start` to start the function. With the default
+port, `curl http://localhost:8080/` returns:
+
+```json
+{"message": "Hello from TypeScript ESM"}
+```
+
+For more about JavaScript ES modules, see [Using ES Modules](esm/README.md).
+
 ## Deploying with the gcloud CLI
 
 If you correctly configured the `main` field and `gcp-build` script in your `package.json` you can deploy to Google Cloud Functions as you would any other Javascript function:
