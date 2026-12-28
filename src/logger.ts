@@ -45,7 +45,7 @@ export function sendCrashResponse({
   statusOverride?: number;
 }) {
   if (!silent) {
-    console.error(err.stack || err);
+    console.error(err?.stack || err);
   }
 
   // If user function has already sent response headers, the response with
@@ -57,7 +57,7 @@ export function sendCrashResponse({
 
     if (process.env.NODE_ENV !== 'production') {
       res.status(statusOverride);
-      res.send((err.message || err) + '');
+      res.send((err?.message || err) + '');
     } else {
       res.sendStatus(statusOverride);
     }

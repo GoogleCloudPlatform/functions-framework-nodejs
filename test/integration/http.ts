@@ -117,4 +117,14 @@ describe('HTTP Function', () => {
       assert.strictEqual(callCount, test.expectedCallCount);
     });
   });
+
+  it('returns a 500 when the function rejects without an error', async () => {
+    functions.http('testHttpFunctionReject', () => Promise.reject());
+
+    const response = await supertest(
+      getTestServer('testHttpFunctionReject'),
+    ).get('/');
+
+    assert.strictEqual(response.status, 500);
+  });
 });
