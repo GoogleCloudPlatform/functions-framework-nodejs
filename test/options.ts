@@ -17,6 +17,7 @@ import {resolve} from 'path';
 import {
   parseOptions,
   FrameworkOptions,
+  OptionsError,
   logExecutionIdSupported,
 } from '../src/options';
 
@@ -156,6 +157,48 @@ describe('parseOptions', () => {
         assert.deepStrictEqual(expectedOptions[opt], options[opt]);
       }
     });
+  });
+
+  describe('timeout', () => {
+    const invalidTimeouts = ['5oops', '0.5', '-0.5', '1e2', '0x10', '1_000'];
+    for (const timeout of invalidTimeouts) {
+      it(`rejects --timeout=${timeout}`, () => {
+        assert.throws(
+          () =>
+            parseOptions(['bin/node', '/index.js', `--timeout=${timeout}`], {}),
+          OptionsError,
+        );
+      });
+      it(`rejects CLOUD_RUN_TIMEOUT_SECONDS=${timeout}`, () => {
+        assert.throws(
+          () =>
+            parseOptions(['bin/node', '/index.js'], {
+              CLOUD_RUN_TIMEOUT_SECONDS: timeout,
+            }),
+          OptionsError,
+        );
+      });
+    }
+
+    for (const {timeout, milliseconds} of [
+      {timeout: '0', milliseconds: 0},
+      {timeout: '7', milliseconds: 7000},
+      {timeout: '  +006  ', milliseconds: 6000},
+    ]) {
+      it(`parses a valid timeout ${JSON.stringify(timeout)} from either source`, () => {
+        assert.strictEqual(
+          parseOptions(['bin/node', '/index.js', `--timeout=${timeout}`], {})
+            .timeoutMilliseconds,
+          milliseconds,
+        );
+        assert.strictEqual(
+          parseOptions(['bin/node', '/index.js'], {
+            CLOUD_RUN_TIMEOUT_SECONDS: timeout,
+          }).timeoutMilliseconds,
+          milliseconds,
+        );
+      });
+    }
   });
 
   const cliOpts = ['bin/node', '/index.js'];
