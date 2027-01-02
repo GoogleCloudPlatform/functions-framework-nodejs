@@ -125,7 +125,8 @@ const TimeoutOption = new ConfigurableOption(
   0,
   (x: string | number) => {
     if (typeof x === 'string') {
-      x = parseInt(x, 10);
+      // Reject partially numeric strings instead of silently truncating them.
+      x = /^[+-]?\d+$/.test(x.trim()) ? parseInt(x, 10) : NaN;
     }
     if (isNaN(x) || x < 0) {
       throw new OptionsError('Timeout must be a positive integer');
